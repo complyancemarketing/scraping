@@ -1,0 +1,2942 @@
+{
+  "b6b4604d3fa17fcb2f9052065dc7b0cb": {
+    "url": "https://tax.gov.ae/ar/statuscheck.aspx",
+    "timestamp": "2025-08-06T11:26:56.228913",
+    "title": "الهيئة الاتحادية للضرائب - حالة الطلب",
+    "text_content": "خدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\nالرئيسية حالة الطلب\nحالة الطلب\nرقم SRN\nأدخل الرمز كما هو مبين في الصورة\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : ديسمبر 27, 2024\nعدد الزيارات : 9543 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:56 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618140\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/statuscheck.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlContentArea$srStatusCheck$txtStatusSearchSRNumber",
+            "placeholder": "رقم SRN"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlContentArea$srStatusCheck$radCaptchaSRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlContentArea_srStatusCheck_radCaptchaSRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlContentArea$srStatusCheck$btnSRNSearch",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days",
+      "og:site_name": "الهيئة الاتحادية للضرائب -   حالة الطلب",
+      "og:title": " حالة الطلب",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الهيئة الاتحادية للضرائب -   حالة الطلب",
+      "twitter:url": "https://tax.gov.ae//ar/statuscheck.aspx",
+      "og:type": "website",
+      "og:url": "https://tax.gov.ae//ar/statuscheck.aspx",
+      "fb:app_id": "144123127676",
+      "description": " - الهيئة الاتحادية للضرائب -   حالة الطلب",
+      "og:description": " - الهيئة الاتحادية للضرائب -   حالة الطلب",
+      "twitter:description": " - الهيئة الاتحادية للضرائب -   حالة الطلب",
+      "og:image": "https://tax.gov.ae/datafolder%2fimages%2flogo.png",
+      "twitter:image": "https://tax.gov.ae/datafolder%2fimages%2flogo.png"
+    }
+  },
+  "fa0079bdb2b2f3d6c8ce4ef990e52758": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax/guides.listing.aspx",
+    "timestamp": "2025-08-06T11:27:11.556229",
+    "title": "الهيئة الاتحادية للضرائب - الأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى",
+    "text_content": "خدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\nالرئيسيةالأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى\nالأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى\nتقدم لكم الهيئة الاتحادية للضرائب مجموعة من الأدلة الإرشادية والتوضيحات والمراجع الأخرى التي من شأنها أن تساعدكم على فهم التزاماتكم الضريبية والإجراءات المتعلقة بها.\nتصفية حسب:\nبحث\nالفئة\n   الكل\n   أرشيف الضريبة الانتقائية\n   الضريبة الانتقائية\n   إجراءات عامة\n   توضيحات عامة\n     الاسم\nتحميل الملفات\nتعليقات\nتقييم\nإجراءات ضريبية - TPGPC1\nجديد\nتاريخ الإصدار : يوليو 25, 2025\nإجراءات عامة\n481 KB\nEXTP011 - النقص الطبيعي في السلع الانتقائية\nجديد\nتاريخ الإصدار : يوليو 17, 2025\nتوضيحات عامة\n454 KB\nالاستثناءات الإدارية | EGAE01\nتاريخ الإصدار : مارس 25, 2025\nالضريبة الانتقائية\n316 KB\nمراجعة التقييمات الضريبية - TAXP008\nتاريخ الإصدار : نوفمبر 13, 2024\nتوضيحات عامة\n535 KB\nTAXP007 - فترة سماح لتحديث المعلومات الخاصة بالسجلات الضريبية\nتاريخ الإصدار : نوفمبر 06, 2024\nتوضيحات عامة\n400 KB\nInitiate Excise Refund\nتاريخ الإصدار : أغسطس 08, 2024\nالضريبة الانتقائية\n4554 KB\n15392 KB\nRegister Business Details\nتاريخ الإصدار : أغسطس 08, 2024\nالضريبة الانتقائية\n6233 KB\n24162 KB\n6108 KB\nدليل المستخدم لاسترداد الضريبة الانتقائية\nتاريخ الإصدار : يوليو 10, 2024\nالضريبة الانتقائية\n4678 KB\n262 KB\nإصدار لائحة تنفيذية جديدة للإجراءات الضريبية\nتاريخ الإصدار : يوليو 28, 2023\nتوضيحات عامة\n655 KB\nالاستثناءات الإدارية - دليل الضريبة الانتقائية\nتاريخ الإصدار : يونيو 19, 2023\nأرشيف الضريبة الانتقائية\n287 KB\nعرض صور : 10 من أصل 117\nالسابق\n1\n2\n3\n4\n5\n...\nالتالي\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : السبت, ديسمبر 04, 2021\nعدد الزيارات : 43076 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:57 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618161\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/taxes/excise.tax/guides.listing.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlContentArea$gnNew20211204$txtKeyword",
+            "placeholder": "ابحث هنا في الأدلة والمراجع والتوضيحات العامة"
+          },
+          {
+            "type": "select-one",
+            "name": "ctl00$ctrlContentArea$gnNew20211204$ddlCategory",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlContentArea$gnNew20211204$btnSearch",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlContentArea_gnNew20211204_repList_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlContentArea_gnNew20211204_pgList_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days",
+      "og:site_name": "الهيئة الاتحادية للضرائب -  الأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى",
+      "og:title": "الأدلة الإرشادية والتوضيحات العامة والمراجع الأخرى",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الهيئة الاتحادية للضرائب -  الأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى",
+      "twitter:url": "https://tax.gov.ae//ar/taxes/excise.tax/guides.listing.aspx",
+      "og:type": "website",
+      "keywords": "Guides, References & Public Clarifications",
+      "og:url": "https://tax.gov.ae//ar/taxes/excise.tax/guides.listing.aspx",
+      "fb:app_id": "144123127676",
+      "description": "تقدم لكم الهيئة الاتحادية للضرائب مجموعة من الأدلة الإرشادية والتوضيحات والمراجع الأخرى ",
+      "og:description": "تقدم لكم الهيئة الاتحادية للضرائب مجموعة من الأدلة الإرشادية والتوضيحات والمراجع الأخرى ",
+      "twitter:description": "تقدم لكم الهيئة الاتحادية للضرائب مجموعة من الأدلة الإرشادية والتوضيحات والمراجع الأخرى ",
+      "og:image": "https://tax.gov.ae//Images/LandingPages/VAT/guides.png",
+      "twitter:image": "https://tax.gov.ae//Images/LandingPages/VAT/guides.png"
+    }
+  },
+  "467079e730029ab3c9b35a62535ed1ff": {
+    "url": "https://tax.gov.ae//ar/Muwafaq.aspx",
+    "timestamp": "2025-08-06T11:27:32.986094",
+    "title": "الهيئة الاتحادية للضرائب - موفق",
+    "text_content": "تواصل معنا\nخدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\nالرئيسيةموفق\nموفق\nانــطلاقاً مــن حــرص الهيئــة الاتحاديــة للضرائــب علــى المســاهمة فــي جهــود دولــة الإمــارات العربيــة المتحــدة لدعــم وتمكيــن قطــاع المشــاريع الصغيــرة والمتوســطة، ودعــم تنميتــه وتطـوره، أطلقت الهيئـة باقة موفق المخصصة لهــذه الفئة من المشــاريع.\n\nماهي باقة موفق؟\nباقة موفق هو مشروع للشركات الصغيرة والمتوسطة في الدولة، والذي يقدم مجموعة من الامتيازات والتسهيلات، والمواد التعليمية المخصصة التي تهدف وتساهم في تعزيز التزام الشركات الصغيرة والمتوسطة في الدولة بالقوانين وتطبيق الإجراءات الضريبية.\n  من هم المؤهلين للتسجيل في باقة موفق؟\nالشركات الصغيرة والمتوسطة.\n\nحزمة الامتيازات الخاصة بباقة موفق:\n•توفير مدراء علاقات للشركات الصغيرة والمتوسطة.\n• برامج محاسبية ضريبية بتكلفة منافسة.\n• عروض الوكلاء الضريبيين.\n• إعطاء الأولوية في انجاز بعض الخدمات المقدمة من قِبل الهيئة الاتحادية للضرائب.\n• مواد تعليمية حول الإجراءات الضريبية.\n• ورش توعوية للشركات الصغيرة والمتوسطة.\n• بالإضافة إلى مميزات أخرى سيتم الإعلان عنها لاحقاً.\n\nهدف المشروع:\n• يهدف المشروع إلى زيادة التزام الشركات الصغيرة والمتوسطة بالقوانين والإجراءات الضريبية.\n• تعزيز الاستباقية في تقديم الخدمات.\n• تعزيز الامتثال الضريبي في تطبيق الإجراءات الضريبية (مثل: التسجيل الضريبي في الوقت المحدد – تقديم الإقرارات\n   الضريبية والسداد في الوقت المحدد – توفير متطلبات التدقيق في الوقت المحدد. إلخ).                   \n• تسهيل ممارسة الأعمال للشركات.\n  يمكنك الدخول إلى منصة موفق عبر الضغط هنا\n    عودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : مارس 16, 2023\nعدد الزيارات : 20833 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:57 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618195\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/Muwafaq.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days"
+    }
+  },
+  "7197991c64b1ae1e10ab8ebd03f0adb1": {
+    "url": "https://tax.gov.ae/ar/taxes/corporate.tax/corporate.tax.guides.references.aspx",
+    "timestamp": "2025-08-06T11:27:45.330499",
+    "title": "الهيئة الاتحادية للضرائب - ضريبة الشركات",
+    "text_content": "خدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\nالرئيسيةضريبة الشركات\nضريبة الشركات\nموضوعات ضريبة الشركات\nالورش الافتراضية لضريبة الشركات\nورش عمل ضريبة الشركات\nالأسئلة الشائعة\nالأدلة الإرشادية والتوضيحات العامة والمراجع الأخرى\nالأدلة الإرشادية والتوضيحات العامة والمراجع الأخرى\nتصفية حسب:\nبحث\nالفئة\n   الكل\n   أدلة ضرائب الشركات\n   توضيحات عامة\n   نشرة دافعي الضرائب\n     الاسم\nتحميل الملفات\nتعليقات\nتقييم\nالإعفاء من الغرامة الإدارية المفروضة لعدم تقديم طلب تسجيل لضريبة الشركات خلال المدة المحددة\nجديد\nتاريخ الإصدار : يوليو 03, 2025\nتوضيحات عامة\n523 KB\nالمقيم الضريبي وشهادة الموطن الضريبي | TPGTR 1\nتاريخ الإصدار : مايو 20, 2025\nأدلة ضرائب الشركات\n873 KB\nالمعاملة الضريبية للمستثمرين في صندوق استثمار عقاري يكون مُعفى من ضريبة الشركات كصندوق استثمار مؤهل | CTP005\nتاريخ الإصدار : أبريل 25, 2025\nتوضيحات عامة\n585 KB\nالتسعير التحويلي | CTGTP1\nتاريخ الإصدار : فبراير 05, 2025\nأدلة ضرائب الشركات\n1606 KB\nالاستثمارالعقاري للأشحاص الطبيعيين | CTGREI1\nتاريخ الإصدار : ديسمبر 27, 2024\nأدلة ضرائب الشركات\n437 KB\nمراجعة التقييمات الضريبية - TAXP008\nتاريخ الإصدار : نوفمبر 13, 2024\nتوضيحات عامة\n535 KB\nصناديق الاستثمار ومديرو الاستثمار - CTGIFM1\nتاريخ الإصدار : نوفمبر 11, 2024\nأدلة ضرائب الشركات\n1059 KB\nTAXP007 - فترة سماح لتحديث المعلومات الخاصة بالسجلات الضريبية\nتاريخ الإصدار : نوفمبر 06, 2024\nتوضيحات عامة\n400 KB\nتسهيلات المجموعة المؤهلة | CTGQGR1\nتاريخ الإصدار : أكتوبر 28, 2024\nأدلة ضرائب الشركات\n896 KB\nCTP004 - تأجيل الموعد النهائي لتقديم اإلقرار الضريبي وسداد ضريبة الشركات المستحقة الدفع لفترات ضريبة محددة\nتاريخ الإصدار : أكتوبر 10, 2024\nتوضيحات عامة\n447 KB\nعرض صور : 10 من أصل 27\nالسابق\n1\n2\n3\nالتالي\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : الإثنين, مارس 18, 2024\nعدد الزيارات : 100868 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:57 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618212\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/taxes/corporate.tax/corporate.tax.guides.references.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlContentArea$gnNew20211204$txtKeyword",
+            "placeholder": "ابحث هنا في الأدلة والمراجع والتوضيحات العامة"
+          },
+          {
+            "type": "select-one",
+            "name": "ctl00$ctrlContentArea$gnNew20211204$ddlCategory",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlContentArea$gnNew20211204$btnSearch",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlContentArea_gnNew20211204_repList_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlContentArea_gnNew20211204_pgList_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days",
+      "og:site_name": "الهيئة الاتحادية للضرائب -  ضريبة الشركات",
+      "og:title": "الأدلة الإرشادية والتوضيحات العامة والمراجع الأخرى",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الهيئة الاتحادية للضرائب -  ضريبة الشركات",
+      "twitter:url": "https://tax.gov.ae//ar/taxes/corporate.tax/corporate.tax.guides.references.aspx",
+      "og:type": "website",
+      "og:url": "https://tax.gov.ae//ar/taxes/corporate.tax/corporate.tax.guides.references.aspx",
+      "fb:app_id": "144123127676",
+      "description": " - الهيئة الاتحادية للضرائب -  ضريبة الشركات",
+      "og:description": " - الهيئة الاتحادية للضرائب -  ضريبة الشركات",
+      "twitter:description": " - الهيئة الاتحادية للضرائب -  ضريبة الشركات",
+      "og:image": "https://tax.gov.ae//Images/LandingPages/ExciseTAX/guides.png",
+      "twitter:image": "https://tax.gov.ae//Images/LandingPages/ExciseTAX/guides.png"
+    }
+  },
+  "f60031cc03db7763ffa266914a581aaf": {
+    "url": "https://tax.gov.ae/ar/content/uae.government.charter.of.future.services.aspx",
+    "timestamp": "2025-08-06T11:28:02.638627",
+    "title": "الهيئة الاتحادية للضرائب - وعد حكومة دولة الإمارات لخدمات المستقبل",
+    "text_content": "تواصل معنا\nخدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\nالرئيسيةوعد حكومة دولة الإمارات لخدمات المستقبل\nوعد حكومة دولة الإمارات لخدمات المستقبل\nوعد حكومة دولة الإمارات لخدمات المستقبل\nإخلاء مسؤولية\nالشروط والأحكام\nبيان النفاذية الرقمية\nسياسة الخصوصية\n\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : ديسمبر 20, 2022\nعدد الزيارات : 9083 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:58 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618228\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/content/uae.government.charter.of.future.services.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days"
+    }
+  },
+  "bf3d8c010764d8f59782a9fe64dc9ae3": {
+    "url": "https://tax.gov.ae/ar/eparticipation/accessibility.policy.aspx",
+    "timestamp": "2025-08-06T11:28:13.897622",
+    "title": "الهيئة الاتحادية للضرائب - بيان النفاذية الرقمية",
+    "text_content": "تواصل معنا\nخدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\nالرئيسيةبيان النفاذية الرقمية\nبيان النفاذية الرقمية\nبيان النفاذية الرقمية\nسياسة المشاركة الرقمية\nالمشورات الالكترونية\nاستطلاعات الرأي\nالمدونات\nشارك.امارات\nمنصات التواصل الاجتماعي\nنحن في الهيئة الاتحادية للضرائب نهدف الى تقديم تجربة رقمية شاملة وسهلة الاستخدام لجميع زوارنا ومستخدمينا.\nأهداف بيان النفاذية الرقمية إلى:\n• ضمان وصول جميع أفراد المجتمع الى المحتوى بما فيهم أصحاب الهمم وتمكينهم من التفاعل مع خدمات الهيئة بسهولة وفعالية.\n• تحسين سهولة الاستخدام للجميع من خلال تصميم واضح وسهل لجميع المستخدمين.\n• ضمان الاستدامة وسهولة التطوير المستقبلي.\n• ترسيخ مبادئ الشفافية وتعزيز الثقة بين افراد المجتمع والهيئة من خلال اتاحة المحتوى بشكل شامل وسهل للجميع.\n• تعزيز الجهود الوطنية لرفع كفاءة الخدمات الرقمية\n• الامتثال للمعايير والقوانين التنظيمية الوطنية والدولية التالية:\n• إطار الخدمات الحكومية الرقمية عبر الانترنت.\n• إرشادات WCAG (مبادئ الوصول الى محتوى الموقع).\n• نظام التصميم الإماراتي.\nجهود الهيئة المستمرة لتحسين إمكانية الوصول \n• مراجعة ملاحظات وتحديات المستخدمين والعمل على إجراءات تحسينية بشكل مستمر\n• العمل على اختبارات وتقييم مستمرة للمواقع الالكترونية \n• التأكد من تطبيق المعايير الوطنية والدولية لسهولة الوصول للمحتوى\nنطاق سياسة النفاذية الرقمية\n• الموقع الإلكتروني للهيئة الاتحادية للضرائب\n• الأنظمة الرقمية الخاصة بخدمات الهيئة\nيمكنكم زيارة الرابط التالي للإطلاع على السياسة الوطنية للنفاذية الرقمية\n  الدليل الارشادي للنفاذية الرقمية:\nسهولة الاستخدام\nتحرص الهيئة الاتحادية للضرائب على تبني مجموعة من القواعد والأنظمة لضمان راحة المستخدمين في تصفح الموقع الإلكتروني أو الحصول على المعلومات عبر توفير إرشادات معمقة. ونقوم علاوةً على ذلك بتوفير روابط تساعد المستخدمين على مشاهدة وتصفح كافة محتويات الموقع الإلكتروني، كما قمنا بتزويده بمزايا إلكترونية متطورة مهمة لإثراء تجربة زيارة الموقع.\n  خاصية الترجمة من النص إلى لغة الإشارة:\nتوفر الهيئة خيار لغة الإشارة مرئياً للتواصل للأشخاص الذين يعانون من ضعف السمع من خلال حركات الذراعين والجسم\n\nالبرامج الرئيسية ومزايا التصفح:\nالبرنامج:\nتوفر الهيئة الاتحادية للضرائب الروابط الرئيسية لتنزيل البرامج التي تمكّن المستخدمين من تصفح محتويات موقعها الإلكتروني. وتضم هذه البرامج: Adobe, Winrar, Winzip, Java, Flash, and Microsoft.\n\nالمزايا\nالنص البديل\nيوفر الموقع الإلكتروني للهيئة الاتحادية للضرائب ميزة \"النص البديل\" لتقديم المعلومات الأساسية وشرح محتوى الصورة المعروضة.\n\nتغيير حجم الخط A+ A-:\nتوفر الهيئة الاتحادية للضرائب ميزة معالجة حجم الخط لجعله أكثر وضوحاً عبر تصغير أو تكبير الكلمات.\n\nاللغتين العربية والإنجليزية\nتوفر الهيئة الاتحادية للضرائب خيار مشاهدة موقعها الإلكتروني باللغتين العربية والإنجليزية، مما يتيح للمستخدمين اختيار اللغة التي تناسبهم.\n\nملفات الصوت/ الفيديو\nيتضمن الموقع الإلكتروني ملفات صوتية ومقاطع فيديو يتم تحميلها عبر مخدمات خارجية، وبدورها تتيح هذه المخدمات للمستخدمين متابعة المعلومات والأخبار المتضمنة في هذه الملفات، بالإضافة إلى الوصول مباشرةً إلى الصفحات الرسمية للهيئة الاتحادية للضرائب على مواقع \"يوتيوب\" و\"تويتر\" و\"فيسبوك\".\n\nالبيانات المفتوحة:\nالموقع الإلكتروني للوزارة لا يتضمن بيانات مغلقة فحسب، وإنما يوفر أيضاً بعض البيانات على شكل ملفات Word، Excel، XML، PDF.\n\nبرامج التصفح\nيدعم الموقع الإلكتروني للهيئة العديد من برامج تصفح الإنترنت مثل انترنت اكسبلورر +9, فاير فوكس +53, كروم +58, سفاري +4.\n\nتغيير حجم النص على صفحة الويب:\nاتبع التعليمات الواردة أدناه لتغيير حجم النص على صفحة الويب.\nلتكبير أو تصغير أو تغيير حجم الخط الافتراضي في برنامج التصفح Internet Explorer النسخة السادسة والنسخ الأحدث منه، يرجى اتباع الخطوات التالية:\nأضغط على القائمة الرئيسية\nاختر \"خيارات العرض\"\nاختر حجم النص المطلوب\nإذا لم يتغير حجم الخط باستخدام الخطوات السابقة، يمكن اتباع طريقة أخرى لاختيار حجم الخط الافتراضي عبر الخطوات الواردة أدناه:\nأضغط \"أدوات\"\nأضغط\"خيارات الإنترنت\"\nحدد المربع المجاور لعبارة \"تجاهل السطر المحدد على صفحة الويب\" وستظهر حينها إشارة ( √ ) ضمن المربع. حدد بعدها المربع المجاور لعبارة \"تجاهل حجم الخط المحدد على صفحات الويب\"، وستظهر حينها إشارة ( √ ) ضمن المربع.\nتغيير دقة الشاشة:\nإن إعدادات دقة الشاشة الأنسب لعرض الموقع الإلكتروني للهيئة هي 1027*768 أو أعلى. ولضبط دقة شاشتك، يرجى اتباع الخطوات التالية:\nأضغط زر قائمة \"إبدأ\"\nاختر \"لوحة التحكم\"\nتأكد من ضبط \"لوحة التحكم\" على النمط الكلاسيكي (تتضمن \"لوحة التحكم\" قائمة من الرموز)\nإذا لم تكن \"لوحة التحكم\" كذلك، قم بإعادة ضبطها على النمط الكلاسيكي\nاختر \"إعدادت العرض\"\nفي مربع \"خصائص العرض\"، أضغط على تبويب \"إعدادات\"\nبعد الدخول إلى الإعدادات، اسحب زر التمرير ومن ثم حرر الزر الأيسر للماوس عندما تجد القيمة المطلوبة لدقة الشاشة\nأضغط \"تطبيق\"\nأغلق \"لوحة التحكم\" بالنقر على زر الإغلاق\nملفات الإكسل (Microsoft Excel)\nفي حال لم يكن برنامج الإكسل متوفراً على جهازك، توفر لك الهيئة الاتحادية للضرائب رابطاً إلكترونياً إلى موقع شركة \"مايكروسوفت\" لتنزيل برنامج Microsoft Excel Viewer 2003 مجاناً؛ ويتيح لك ذلك مشاهدة ونسخ وطباعة ونقل الجداول إلى برامج أخرى لعرض البيانات.\n\nملفات الوورد (Microsoft Office Word)\nفي حال كان لديك برنامج Microsoft Word 97 أو نسخة أحدث منه، يوفر لك الموقع الإلكتروني للهيئة رابطاً إلكترونياً لتنزيل برنامج Word Viewer 2003 مجاناً من موقع شركة \"مايكروسوفت\"؛ ويتيح لك ذلك مشاهدة وطباعة ونسخ مستندات الوورد كبديل عن جميع نسخ الوورد السابقة.\n\nملفات PDF:\nتتيح ملفات PDF للمستخدمين عرض الكتب والمستندات الأخرى القابلة للطباعة والمشاهدة. ولمشاهدة هذا النوع من الملفات، أنت بحاجة إلى تنزيل برنامج Adobe Reader.\n\nتحويل ملفات PDF إلى صيغة HTML:\nتزود الهيئة الاتحادية للضرائب متصفحي موقعها الإلكتروني ببرنامج Adobe نظراً لأهميته الكبيرة في إتاحة مختلف المعلومات والتطبيقات البرمجية لجميع المستخدمين بمن فيهم ضعاف البصر. وينبغي لذلك اتباع الإرشادات التالية:\nافتح ملف PDF الذي ترغب بتحويله\nافتح أداة التحويل في نافذة جديدة\nانسخ عنوان URL\nالصق العنوان في الصندوق المخصص لذلك في نافذة التحويل\nأضغط للحصول على عنوان المستند على شكل زر رابط\n  في حال لم تستطع فتح ملف موجود على الموقع الإلكتروني للوزارة، ننصحك بتنزيل الملف وفتحه على حاسوبك. وفيما يلي الخطوات التي ينبغي اتباعها لذلك:\nأضغط بالزر الأيمن للماوس على الملف\nاختر \"حفظ الهدف باسم\"\nاختر المجلد الذي تريد حفظ الملف فيه (اختر عنواناً معبراً له)\nعند امتلاك البرنامج المناسب، سيتم عرض الملف تلقائياً\nفي حال عدم توفر البرنامج المناسب، اتبع الإرشادات الواردة أعلاه مع ملفات PDF\nخاصية اختصارات لوحة المفاتيح: \nتم تمكين التنقل باستخدام لوحة المفاتيح للأشخاص ذوي الإعاقات الحركية أو البصرية أو أي شخص غير قادر على استخدام الفأرة\n  خاصية \"قارئ النصوص\": \nتوفر الهيئة خاصية قارئ النصوص لتحويل النص إلى كلام يمكن الاستماع عليه\n  خاصية الضغط على مفتاح التبويب Tab: \nيتم تفعيل خيار \"Tab\" لنقل التركيز للأمام إلى العنصر التفاعلي التالي (مثل حقل الإدخال والأزرار...إلخ) في النموذج\n  هيكلية العناوين\n• تساعدك العناوين على فهم محتوى الصفحة بشكل أسرع.\n• استخدم قارئ الشاشة وسيمكنك من التنقل مباشرة بين العناوين لتصفح المحتوى بسهولة.\nالمستعرضات الداعمة:\n Google Chrome الإصدار 90\nMozilla Firefox  \n Apple Safari \nMicrosoft Edge  \n          عودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : أبريل 16, 2025\nعدد الزيارات : 13256 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:58 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618244\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/eparticipation/accessibility.policy.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days"
+    }
+  },
+  "38862d24ec2f49c5beedd2cd0c670e60": {
+    "url": "https://tax.gov.ae//ar/taxes/corporate.tax/corporate.tax.topics.aspx",
+    "timestamp": "2025-08-06T11:28:25.835900",
+    "title": "الهيئة الاتحادية للضرائب - ضريبة الشركات",
+    "text_content": "تواصل معنا\nخدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\nالرئيسيةضريبة الشركات\nضريبة الشركات\nموضوعات ضريبة الشركات\nتسهيلات الأعمال الصغيرة\nالشخص المُعفى: عدم استيفاء الشروط\nالشخص المُعفى\nالوعاء الضريبي- الأشخاص غير المقيمين\nأساس الخضوع للضريبة – الشخص الطبيعي\nالمنشأة الدائمة\nالأشخاص الذين تتم إدارتهم والتحكم فيهم بشكل فعال في دولة الإمارات\nالشخص الاعتباري المقيم\nالورش الافتراضية لضريبة الشركات\nورش عمل ضريبة الشركات\nالأسئلة الشائعة\nالأدلة الإرشادية والتوضيحات العامة والمراجع الأخرى\nتسهيلات الأعمال الصغيرة\nمن الذي يمكنه اختيار تسهيلات الأعمال الصغيرة؟\n  الشخص المقيم (الشخص الطبيعي والشخص الاعتباري)\n \n  ما هي شروط تسهيلات الأعمال الصغيرة؟\nأن يتم إجراء الاختيار لكل فترة ضريبية\nأن تكون الإيرادات تساوي او تقل عن 3,000,000 درهم إماراتي في كل من الفترة الضريبية الحالية وجميع الفترات الضريبية السابقة.\n    ما هي تسهيلات الأعمال الصغيرة؟\n  يُعامل على انه لم يحقق أي دخل خاضع للضريبة عن الفترة الضريبية\nلا يجب الاحتفاظ بمستندات التسعير التحويلي، ومع ذلك يجب الامتثال لمبدأ السعر المحايد\nلا تسري الإعفاءات والتسهيلات والخصومات الأخرى\n    من الذي لا يمكنه اختيار تسهيلات الأعمال الصغيرة؟\n  الشخص المؤهل القائم في المنطقة الحرة\nالشركة العضو في مجموعة شركات متعددة الجنسيات يجاوز إجمالي إيراداتها الموحدة 3.15 مليار درهم إماراتي\n    مثال: الإيرادات عن الفترات الضريبية السابقة\n  السيد علي يمارس أعمالا في الفجيرة، وهو شخص مقيم في دولة الإمارات لأغراض ضريبة الشركات، وتنتهي فترته الضريبية في 31 ديسمبر من كل عام. \n    في الفترة الضريبية التي تنتهي في 31 ديسمبر 2026، حقق السيد علي إيرادات بقيمة 1،900،000 درهم إماراتي. وفي الفترة الضريبية السابقة المنتهية في 31 ديسمبر 2025، حقق إيرادات بقيمة  4،300،000 درهم إماراتي.\n    السيد علي غير مؤهل للاستفادة من تسهيلات الأعمال الصغيرة للفترة الضريبية المنتهية في 31 ديسمبر 2026 حيث تجاوزت إيراداته 3،000،000 درهم اماراتي في الفترة الضريبية السابقة\n       \nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : ديسمبر 28, 2023\nعدد الزيارات : 51769 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:58 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618250\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/taxes/corporate.tax/corporate.tax.topics.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      [
+        [
+          "السيد علي يمارس أعمالا في الفجيرة، وهو شخص مقيم في دولة الإمارات لأغراض ضريبة الشركات، وتنتهي فترته الضريبية في 31 ديسمبر من كل عام. \n   ",
+          "في الفترة الضريبية التي تنتهي في 31 ديسمبر 2026، حقق السيد علي إيرادات بقيمة 1،900،000 درهم إماراتي. وفي الفترة الضريبية السابقة المنتهية في 31 ديسمبر 2025، حقق إيرادات بقيمة  4،300،000 درهم إماراتي.\n   ",
+          "السيد علي غير مؤهل للاستفادة من تسهيلات الأعمال الصغيرة للفترة الضريبية المنتهية في 31 ديسمبر 2026 حيث تجاوزت إيراداته 3،000،000 درهم اماراتي في الفترة الضريبية السابقة\n   "
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days"
+    }
+  },
+  "ccb0699061c728bf39ae9d030a0482d5": {
+    "url": "https://tax.gov.ae/ar",
+    "timestamp": "2025-08-06T11:28:39.238038",
+    "title": "Federal Tax Authority United Arab Emirates",
+    "text_content": "خدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nتسجيل الفيديو للورش التوعوية حول ضريبة الشركات والقطاع العقاري متوفر الاّن\nاقرأ المزيد\n1\n2\n3\n4\n5\n6\nآخر الأخبار\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\n\"الاتحادية للضرائب\": ضبط أكثر من 3.5 مليون علبة مُنتجات انتقائية غير مدفوعة ...\nورشة عمل لـ \"الاتحادية للضرائب\" في ابوظبي حول ضريبة الشركات المُتعلقة بـ ...\nورشة عمل لتعريف قطاعات الأعمال في رأس الخيمة بقواعد تحديد الدخل الخاضع ...\nالخدمات الأكثر إستخداماً\nإظهار الكل\nاسترداد الضريبة لمواطني الدولة عن بناء المساكن الجديدة\nعرض التفاصيل\nابدأ\nإصدار الشهادات الضريبية (الموطن الضريبي والأنشطة التجارية )\nعرض التفاصيل\nابدأ\nطلب إعادة نظر\nعرض التفاصيل\nابدأ\nطلب التوضيحات الضريبية\nعرض التفاصيل\nابدأ\nالتسجيل في ضريبة الشركات\nعرض التفاصيل\nابدأ\nإضافات جديدة\nجديد\nالمعاملة الضريبية للمستثمرين في صندوق استثمار عقاري يكون مُعفى من ضريبة الشركات ...\n(585 KB)\nتحميل الملف\n(13050 KB)\nنشرة دافعي الضرائب – مارس 2025\n(296 KB)\nقرار الهيئة الإتحادية للضرائب رقم (1) لسنة 2025 في شأن ...\n(371 KB)\nقرار الهيئة الاتحادية للضرائب رقم (3) لسنة 2024 في شأن ...\n(368 KB)\nقرار مجلس الوزراء رقم (81) لسنة 2023 في شأن شروط ...\nاخبارنا\nإظهار الكل\nأخبار الضرائب\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأغسطس 03, 2025\nأخبار الضرائب\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\nيوليو 29, 2025\nأخبار الضرائب\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\nيوليو 20, 2025\nأخبار الضرائب\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\nيوليو 17, 2025\nالمركز الاعلامي\nإظهار الكل\nالمركز الاعلامي\nقنوات وسائل التواصل الاجتماعي\nالفيسبوك\nانستجرام\nيوتيوب\nFederal Tax Authority - الهيئة الاتحادية للضرائب\n25 فبراير 2022 08:53\nOn the 60th #KuwaitiNationalDay, we congratulate the State of Kuwait, its leadership ...\n\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:58 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618271\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days",
+      "og:site_name": "Federal Tax Authority United Arab Emirates",
+      "og:title": "Federal Tax Authority - United Arab Emirates",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Federal Tax Authority United Arab Emirates",
+      "twitter:url": "https://tax.gov.ae//ar/",
+      "og:type": "website",
+      "keywords": "vat, tax, united arab emirates, federal tax authority, abu dhabi, dubai",
+      "og:url": "https://tax.gov.ae//ar/",
+      "fb:app_id": "144123127676",
+      "description": "Federal Tax Authority - UAE, FTA Abu Dhabi, FTA, United Arab Emirates,Federal Tax Authority - United Arab Emirates, FTA Dubai",
+      "og:description": "Federal Tax Authority - UAE, FTA Abu Dhabi, FTA, United Arab Emirates,Federal Tax Authority - United Arab Emirates, FTA Dubai",
+      "twitter:description": "Federal Tax Authority - UAE, FTA Abu Dhabi, FTA, United Arab Emirates,Federal Tax Authority - United Arab Emirates, FTA Dubai",
+      "og:image": "https://tax.gov.ae/datafolder/Images/tax_social_logo.png",
+      "twitter:image": "https://tax.gov.ae/datafolder/Images/tax_social_logo.png"
+    }
+  },
+  "49174c0a48896b74331f939422aca72f": {
+    "url": "https://tax.gov.ae/ar/services.aspx",
+    "timestamp": "2025-08-06T11:29:27.287105",
+    "title": "الهيئة الاتحادية للضرائب - الخدمات",
+    "text_content": "تواصل معنا\nخدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\nالرئيسيةالخدمات\nالخدمات\nتُقدم الهيئة الاتحادية للضرائب باقة من الخدمات الإلكترونية الشاملة والمتميزة بهدف إتاحة الفرصة للخاضعين للضريبة للإستفادة من هذه الخدمات بأفضل وأبسط الطرق.\nيرجى الضغط هنا لتحميل دليل خدمات الهيئة الاتحادية للضرائب\nالخدمات الأكثر إستخداماً\nاسترداد الضريبة لمواطني الدولة عن بناء المساكن الجديدة\nعرض التفاصيل\nابدأ\nإصدار الشهادات الضريبية (الموطن الضريبي والأنشطة التجارية )\nعرض التفاصيل\nابدأ\nطلب إعادة نظر\nعرض التفاصيل\nابدأ\nطلب التوضيحات الضريبية\nعرض التفاصيل\nابدأ\nالتسجيل في ضريبة الشركات\nعرض التفاصيل\nابدأ\nتصفية حسب:\nالنوع\n   الكلّ\n   خدمة المتعاملين\n   التسجيل\n   الاسترداد\n   الفئة\n   الكلّ\n    فرد - شخص طبيعي\n   قطاع الأعمال\n   حكومي/ قطاع شبه حكومي\n   كلمة البحث\n  تجديد تسجيل المناطق المحددة للضريبة الانتقائية\nعرض التفاصيل\nابدأ\nتسجيل المناطق المحددة للضريبة الانتقائية\nعرض التفاصيل\nابدأ\nربط الوكيل الضريبي بالوكالة الضريبية\nعرض التفاصيل\nابدأ\nطلب الطوابع الرقمية الضريبية\nعرض التفاصيل\nاسترداد ضريبة القيمة المضافة للأعمال الأجنبية الزائرة\nعرض التفاصيل\nابدأ\nاسترداد المبالغ الإضافية للمسجلين\nعرض التفاصيل\nابدأ\nطلب التوضيحات الضريبية\nعرض التفاصيل\nابدأ\nطلب إعادة نظر\nعرض التفاصيل\nابدأ\nطلب استفسار\nعرض التفاصيل\nابدأ\nطلب تغيير آلية تجزئة ضريبة المدخلات\nعرض التفاصيل\nاسترداد ضريبة القيمة المضافة للسياح\nعرض التفاصيل\nتسجيل وكيل ضريبي\nعرض التفاصيل\nابدأ\nتسجيل وكالة ضريبية\nعرض التفاصيل\nابدأ\nتسجيل محلات التجزئة في نظام رد ضريبة القيمة المضافة للسياح\nعرض التفاصيل\nابدأ\nالتسجيل لضريبة القيمة المضافة\nعرض التفاصيل\nابدأ\nتعديل سجلات المجموعة الضريبية\nعرض التفاصيل\nابدأ\nترخيص موردي خدمات المعارض والمؤتمرات\nعرض التفاصيل\nتسجيل أمين المستودع\nعرض التفاصيل\nابدأ\nاعتماد أنظمة محاسبية ضريبية\nعرض التفاصيل\nتسجيل السلع الانتقائية\nعرض التفاصيل\nابدأ\nاسترداد الضريبة لمواطني الدولة عن بناء المساكن الجديدة\nعرض التفاصيل\nابدأ\nتسجيل شركات التخليص الجمركي\nعرض التفاصيل\nابدأ\nاسترداد الضريبة عن بناء وتشغيل المساجد\nعرض التفاصيل\nابدأ\nإلغاء تسجيل المناطق المحددة للضريبة الانتقائية\nعرض التفاصيل\nابدأ\nطلب التصريح عن السلع المفقودة والتالفة\nعرض التفاصيل\nابدأ\nإلغاء تسجيل شركات التخليص الجمركي\nعرض التفاصيل\nابدأ\nتعديل الضمانات المالية لشركات التخليص الجمركي\nعرض التفاصيل\nابدأ\nإلغاء التسجيل لضريبة القيمة المضافة\nعرض التفاصيل\nابدأ\nالتسجيل للضريبة الانتقائية\nعرض التفاصيل\nابدأ\nتعديل سجل السلع الانتقائية\nعرض التفاصيل\nابدأ\nإلغاء التسجيل للضريبة الانتقائية\nعرض التفاصيل\nابدأ\nإلغاء تسجيل المجموعات الضريبية\nعرض التفاصيل\nابدأ\nتعديل تسجيل أمين المستودع\nعرض التفاصيل\nابدأ\nطلب تقسيط الغرامات الإدارية أو الاعفاء منها\nعرض التفاصيل\nابدأ\nاسترداد ضريبة القيمة المضافة والضريبة الانتقائية للبعثات والهيئات الدبلوماسية والمنظمات الدولية\nعرض التفاصيل\nابدأ\nالتسجيل في ضريبة الشركات\nعرض التفاصيل\nابدأ\nتقديم مقترح\nعرض التفاصيل\nابدأ\nتقديم شكوى / ملاحظة\nعرض التفاصيل\nابدأ\nإصدار شهادات التسجيل\nعرض التفاصيل\nابدأ\nإصدار الشهادات الضريبية (الموطن الضريبي والأنشطة التجارية )\nعرض التفاصيل\nابدأ\nتعديل سجلات الوكلاء الضريبيين\nعرض التفاصيل\nابدأ\nطلب الاستثناء الإداري\nعرض التفاصيل\nابدأ\nتعديل السجلات الضريبية\nعرض التفاصيل\nابدأ\nتسجيل المجموعات الضريبية\nعرض التفاصيل\nابدأ\nشكوى ضد وكيل ضريبي\nعرض التفاصيل\nابدأ\nإلغاء التسجيل لضريبة الشركات\nعرض التفاصيل\nابدأ\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : مارس 10, 2023\nعدد الزيارات : 468571 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:59 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618371\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/services.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__LASTFOCUS",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "select-one",
+            "name": "ctl00$ctrlContentArea$ctlServices$ddlServiceType",
+            "placeholder": ""
+          },
+          {
+            "type": "select-one",
+            "name": "ctl00$ctrlContentArea$ctlServices$ddlCategory",
+            "placeholder": ""
+          },
+          {
+            "type": "select-one",
+            "name": "ctl00$ctrlContentArea$ctlServices$ddlSubCategory",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlContentArea$ctlServices$txtKeyword",
+            "placeholder": "بحث الخدمات"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlContentArea$ctlServices$btnSearch",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days",
+      "og:site_name": "الهيئة الاتحادية للضرائب -  الخدمات ",
+      "og:title": "بطاقات الخدمات",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الهيئة الاتحادية للضرائب -  الخدمات ",
+      "twitter:url": "https://tax.gov.ae//ar/services.aspx",
+      "og:type": "website",
+      "og:url": "https://tax.gov.ae//ar/services.aspx",
+      "fb:app_id": "144123127676",
+      "description": "تُقدم الهيئة الاتحادية للضرائب باقة من الخدمات الإلكترونية الشاملة والمتميزة بهدف إتاحة ",
+      "og:description": "تُقدم الهيئة الاتحادية للضرائب باقة من الخدمات الإلكترونية الشاملة والمتميزة بهدف إتاحة ",
+      "twitter:description": "تُقدم الهيئة الاتحادية للضرائب باقة من الخدمات الإلكترونية الشاملة والمتميزة بهدف إتاحة ",
+      "og:image": "https://tax.gov.ae/datafolder%2fimages%2flogo.png",
+      "twitter:image": "https://tax.gov.ae/datafolder%2fimages%2flogo.png"
+    }
+  },
+  "ae4ced64577a44ca61dc4726fd20535b": {
+    "url": "https://tax.gov.ae/ar/taxes.aspx",
+    "timestamp": "2025-08-06T11:29:41.790306",
+    "title": "الهيئة الاتحادية للضرائب - الضرائب",
+    "text_content": "خدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\n\"الاتحادية للضرائب\" تؤكد أهمية الإسراع بالتسجيل لضريبة الشركات للاستفادة من مُبادرة \"الإعفاء ...\nالرئيسيةالضرائب\nالضرائب\nضريبة القيمة المضافة\nضريبة القيمة المضافة هي ضريبة استهلاك تُفرض على كل مرحلة من مراحل سلسلة التوريد ويتحملها بشكل أساسي المستهلك النهائي.\nالمزيد\nالضريبة الانتقائية\nالضريبة الانتقائية هي إحدى الضرائب غير المباشرة وتُفرض على سلعٍ محددة، تكون عادةً ضارةً بصحة الانسان أو البيئة.\nالمزيد\nضريبة الشركات\nضريبة الشركات هي شكل من أشكال الضرائب المباشرة المفروضة على صافي الدخل أو ربح الأعمال. في بعض الدول الأخرى، تتم الإشارة إلى ضريبة الشركات أحيانًا باسم \"ضريبة دخل الشركات\" أو \"ضريبة أرباح الأعمال\"\nالمزيد\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : نوفمبر 23, 2021\nعدد الزيارات : 210081 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:59 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618388\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/taxes.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days",
+      "og:site_name": "الهيئة الاتحادية للضرائب -  الضرائب",
+      "og:title": "ضريبة القيمة المضافة",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "الهيئة الاتحادية للضرائب -  الضرائب",
+      "twitter:url": "https://tax.gov.ae//ar/taxes.aspx",
+      "og:type": "website",
+      "og:url": "https://tax.gov.ae//ar/taxes.aspx",
+      "fb:app_id": "144123127676",
+      "description": " - الهيئة الاتحادية للضرائب -  الضرائب",
+      "og:description": " - الهيئة الاتحادية للضرائب -  الضرائب",
+      "twitter:description": " - الهيئة الاتحادية للضرائب -  الضرائب",
+      "og:image": "https://tax.gov.ae//Images/VAT/vat.png",
+      "twitter:image": "https://tax.gov.ae//Images/VAT/vat.png"
+    }
+  },
+  "16d106417ddaaf9ba4a259b59ded5edc": {
+    "url": "https://tax.gov.ae/ar/content/privacy.policy.aspx",
+    "timestamp": "2025-08-06T11:29:56.403994",
+    "title": "الهيئة الاتحادية للضرائب - سياسة الخصوصية",
+    "text_content": "تواصل معنا\nخدمات الهيئة متاحة فقط عبر الهوية الرقمية! سجل في الهوية الرقمية هنا\nتسجيل الدخول\nجولة إرشادية\nخدمة آر. إس. إس\nأرسل إلى صديق\nاسئلة متكررة\nاستمع لهذه الصفحة\nسهولة التصفح\nالبحث الآن اكثر ذكاءً مع ChatGPT\nالبحث المتقدم\nعن الهيئة\nالضرائب\nالأنشطة الواقعية\nالدعم الضريبي\nالخدمات\nالبيانات المفتوحة\nالمشاركة الرقمية\nالتشريعات\nالمركز الاعلامي\nالخدمات الإلكترونية\nEnglish\n2\nإخطارات هامة\nإتصل بنا\nقيم تجربتك\nرقيب\nرقيب\nطابعة\nالصفحات الأكثر زيارة\nاضغط لحاسبة ضريبة القيمة المضافة\nتحقق من رقم التسجيل الضريبي\nحالة الطلب\nحالة الطلب\n\nآخر الأخبار\n28 ألف مُستفيد من 85 فعالية توعوية نفَّذتها \"الاتحادية للضرائب\" بجميع إمارات ...\nأكثر من 33.9 ألف مُستفيد من مُبادرة الإعفاء من غرامة التأخُّر في ...\n3.2 مليارات درهم مبالغ ضريبية استردها مواطنون عن بناء مساكنهم الجديدة حتى ...\nالرئيسيةسياسة الخصوصية\nسياسة الخصوصية\nوعد حكومة دولة الإمارات لخدمات المستقبل\nإخلاء مسؤولية\nالشروط والأحكام\nبيان النفاذية الرقمية\nسياسة الخصوصية\nتسعى الهيئة جاهدة لحماية خصوصية ومعلومات مُستخدمي موقعها الإلكتروني (\"المُستخدمون\")، وستسعى لتطبيق السياسة التالية.\n\nباستمرارك في استخدام هذا الموقع الإلكتروني، أنت توافق على قيام الهيئة بجمع واستخدام المعلومات على النحو الموضَّح في هذه السياسة، بما فيها المعلومات الخاصة بك التي تقدمها طوعًا، أو يتم الحصول عليها بخلاف ذلك عن طريق جهاز الحاسب الآلي لديك أو أي جهاز آخر تستخدمه للوصول إلى هذا الموقع.\n\nوتهدف سياسة الهيئة إلى الحد من المعلومات المُجموعة من المُستخدمين إلى الحد الأدنى اللازم لتمكين الهيئة من تقديم خدماتها وأداء وظائفها، بما في ذلك – دون حصر – التواصُل مع المُستخدمين واستكمال طلباتهم أو إتمام أي مُعاملة بين الهيئة وأي مُستخدم.\n\nأنواع المعلومات المجموعة\nفي سبيل القيام بذلك، يجوز للهيئة جمع وتخزين ومُعالجة وتحليل واستخدام مختلف أنواع البيانات من المُستخدمين، بما فيها – دون حصر:\n المعلومات عن أجهزة الحاسب الآلي لدى المُستخدمين وعن زياراتهم للموقع الإلكتروني للهيئة واستخدامهم له (بما يشمل عناوين بروتوكول الإنترنت والمواقع الجُغرافية، وأنواع مُتصفحات الإنترنت، وطول مدة الزيارات وعدد مرات مُشاهدة الصفحات)؛\nالمعلومات التي يُقدِّمها المُستخدمون طوعًا للهيئة عن طريق استخدام موقع الهيئة. وقد تتضمن تلك المعلومات أسماء المُستخدمين وأرقام هويتهم الإماراتية وعناوين البريد الإلكتروني الخاصة بهم وأرقام هواتفهم؛\nمعلومات الشركات، بما فيها البيانات المالية أو بيانات موظفي الشركة أو الخرائط، أو غيرها من المعلومات الخاصة بالمُعاملات، وما إلى ذلك؛ أو\nمعلومات بطاقة ائتمان المُستخدم.\n  استخدام البيانات المجموعة\nيجوز للهيئة جمع أو تخزين أو معالجة أو تحليل أو استخدام أو نقل هذه المعلومات لمختلف الأغراض، بما فيها – دون حصر:\n التواصُل مع المُستخدمين، بما في ذلك ما يكون بشأن الاستفسارات والاقتراحات والشكاوى؛\nإرسال الإخطارات أو الإعلانات أو المعلومات أو غيرها من الرسائل التسويقية عبر البريد الإلكتروني؛\nتقديم خدمات إضافية في المُستقبل؛\nتحليل استخدام الموقع الإلكتروني للهيئة والمعلومات المُشار إليها أعلاه؛ و\nإدارة وظائفها القانونية بمقتضى القانون.\n  ويجوز للهيئة نقل المعلومات التي تجمعها من المُستخدمين إلى الدوائر الحكومية الإماراتية الأخرى، وإلى كيانات أخرى في ولايات قضائية أو بُلدان أخرى – حيثما ترى الهيئة ذلك ضروريًا أو بخلاف ذلك لازمًا بحكم القانون.\n\nوتستخدم الهيئة تحليلات غوغل، التي تنشئ معلومات إحصائية عن استخدام الموقع، وذلك عن طريق ملفات تعريف الارتباط المُخزَّنة على أجهزة الحاسب الآلي لدى المُستخدمين أو أي أجهزة أخرى يستخدمونها للوصول إلى الموقع. ويُخزِّن غوغل هذه المعلومات؛ ويُمكن الاطلاع على سياسة الخصوصية لموقع غوغل عبر الرابط التالي:http://www.google.com/privacypolicy.html.\nعودة\nهل وجدت هذا المحتوى مفيدًا؟\nيمكنك مساعدتنا على التحسين من خلال تقديم تعليقاتك حول تجربتك.\nنعم\nلا\nآخر تحديث للصفحة : أكتوبر 17, 2021\nعدد الزيارات : 13177 زيارة\nسجل للحصول على آخر التحديثات\nإرسال\niOS\nAndroid\nتحميل اماراتاكس\nتطبيق جوال لنظامي التشغيل iOS و Android\n  ضرائب.امارات\nموفق\nمركز المعرفة\nفعالياتنا\nقائمة المصطلحات\nتواصل معنا\nالأسئلة الشائعة\nبريتكوم\nأخبار الضرائب\nالمركز الإعلامي\nالدعم الضريبي\nالتسجيل في نظام ضريبة القيمة المضافة\nطلب التوضيحات الضريبية\nالخدمات\nرقيب\nحل النزاعات الضريبية\nالوظائف\nخريطة الموقع\nموقعنا\nمبنى شركة الإمارات للاستثمار العقاري ، ص. 2440 ، أبوظبي ، الإمارات العربية المتحدة\nأبراج سنترال بارك التجارية - مركز دبي المالي العالمي ، ص. 2440 ، دبي ، الإمارات العربية المتحدة\n800 82923\n info@tax.gov.ae\n  الإضافات\nيجب أن تكون دقة الشاشة 1024X768 لأفضل تصفح للموقع يدعم الموقع متصفحات مايكروسوفت ايدج ، فاير فوكس 65+ ، اوبرا 6.0+, كروم\nآخر تحديث للصفحة : أغسطس 06 2025 05:59 ص\nوعد حكومة دولة الإمارات لخدمات المستقبل\n|\nإخلاء مسؤولية\n|\nالشروط والأحكام\n|\nبيان النفاذية الرقمية\n|\nسياسة الخصوصية\nجميع الحقوق محفوظة 2025©\nمجموع الزوار: 19618408\nلغة الإشارة",
+    "forms": [
+      {
+        "action": "https://tax.gov.ae/ar/content/privacy.policy.aspx",
+        "method": "post",
+        "inputs": [
+          {
+            "type": "hidden",
+            "name": "ctrlScriptManager_TSM",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTTARGET",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__EVENTARGUMENT",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATE",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "__VIEWSTATEGENERATOR",
+            "placeholder": ""
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSaveAccessibilitysettings",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourName",
+            "placeholder": "أدخل إسمك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtYourEmailAddress",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendName",
+            "placeholder": "أدخل إسم صديقك"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtFriendEmailAddress",
+            "placeholder": "أدخل البريد الالكتروني لصديقك"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSendEmail",
+            "placeholder": ""
+          },
+          {
+            "type": "search",
+            "name": "ctl00$ctrlHeader$txtQuickSearch",
+            "placeholder": "ابحث في الموقع"
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "checkbox",
+            "name": "",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ قبل ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "المبلغ بعد ضريبة القيمة المضافة (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "ضريبة القيمة المضافة 5% (درهم)"
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$txtTrnNumberVerify",
+            "placeholder": "رقم المعاملة المرجعي"
+          },
+          {
+            "type": "submit",
+            "name": "ctl00$ctrlHeader$btnSubmit",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "ctl00$ctrlHeader$radCaptchaTRN$CaptchaTextBox",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00_ctrlHeader_radCaptchaTRN_ClientState",
+            "placeholder": ""
+          },
+          {
+            "type": "text",
+            "name": "",
+            "placeholder": "أدخل بريدك الإلكتروني"
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$addonsZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$FooterLinks",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$LinksZoneID",
+            "placeholder": ""
+          },
+          {
+            "type": "hidden",
+            "name": "ctl00$ctrlFooter$SocialZoneID",
+            "placeholder": ""
+          }
+        ]
+      }
+    ],
+    "tables": [
+      [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ]
+    ],
+    "metadata": {
+      "viewport": "width=device-width, initial-scale=1.0, user-scalable=1, minimum-scale=1,maximum-scale=5.0",
+      "author": "Federal Tax Authority",
+      "robots": "index,follow",
+      "revisit-after": "7 days"
+    }
+  },
+  "c5d63d0b1282e9f553ea049027fadd9a": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.accounting.software.vendors/how.to.become.an.accredited.software.vendor.aspx",
+    "timestamp": "2025-08-06T11:30:08.528615",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0350eaba657d4961ad044ac1ef66b7fa": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax.aspx",
+    "timestamp": "2025-08-06T11:30:12.744553",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0a29a82483239d876330abbdfb29b9ff": {
+    "url": "https://tax.gov.ae/ar/taxes/corporate.tax/faqs.aspx",
+    "timestamp": "2025-08-06T11:30:13.760031",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "529dd3c20f314c31b9c9d5b1217879c7": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/federal.tax.authority.announces.aed.3.2.billion.in.tax.refunds.for.uae.nationals.building.new.residences.by.june.2025.and.more.than.18k.retailers.are.connected.to.the.digital.tax.refund.system.for.tourists.aspx",
+    "timestamp": "2025-08-06T11:30:14.769758",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "87071d32fee8c992fca1caa8c6f39110": {
+    "url": "https://tax.gov.ae/ar/about.fta/smart.applications.aspx",
+    "timestamp": "2025-08-06T11:30:15.776170",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "bd2de0a3b749e8ceae5262a9cd01ea78": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/A.workshop.to.familiarise.business.sectors.in.Ras.Al.Khaimah.aspx",
+    "timestamp": "2025-08-06T11:30:16.788266",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "ee4748707f55f0941a302f2fca5eed98": {
+    "url": "https://tax.gov.ae/ar/media.centre/events.aspx",
+    "timestamp": "2025-08-06T11:30:17.801592",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "8a630c5af391a7c0b68f62334f5930f9": {
+    "url": "https://tax.gov.ae/ar/eparticipation/fta.consultations.aspx",
+    "timestamp": "2025-08-06T11:48:06.636448",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "e040ff85b83cae9f44ca013261cb60ec": {
+    "url": "https://tax.gov.ae/ar/Legislation.archive.aspx",
+    "timestamp": "2025-08-06T11:48:07.641770",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "2bc19e7a20d6bc8171b187633ecec45c": {
+    "url": "https://tax.gov.ae/ar/eparticipation/fta.blogs.aspx",
+    "timestamp": "2025-08-06T11:48:08.649329",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "cfd42e09a3ad8ae365c68c876f6fd5ff": {
+    "url": "https://tax.gov.ae/ar/open.data/open.data.aspx",
+    "timestamp": "2025-08-06T11:48:09.662774",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c1eb8ef3a5bf8a2aad3d2b57dfcf7ac7": {
+    "url": "https://tax.gov.ae/sitemap_index.xml",
+    "timestamp": "2025-08-06T11:48:10.675660",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c45b3788512f97d307786705e136b2ef": {
+    "url": "https://tax.gov.ae/ar/content/disclaimer.aspx",
+    "timestamp": "2025-08-06T11:49:41.039791",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "ec66697b7d7781ceb7cc73f8a4cbbac2": {
+    "url": "https://tax.gov.ae/ar/about.fta/excellence.initiatives.aspx",
+    "timestamp": "2025-08-06T11:49:42.046558",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4df1358067f765ccdb5af66e626f67b0": {
+    "url": "https://tax.gov.ae/ar/media.centre/events/events.aspx",
+    "timestamp": "2025-08-06T11:49:43.056461",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "3161e01b5a77715264467486c88308fd": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/28000.beneficiaries.from.85.awareness.activities.conducted.by.the.federal.tax.authority.across.all.uae.emirates.during.the.first.half.of.this.year.aspx",
+    "timestamp": "2025-08-06T11:49:44.064080",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "576292d16dbfeaaceb792acde321cc0c": {
+    "url": "https://tax.gov.ae//ar/whistleblowing.form.aspx",
+    "timestamp": "2025-08-06T11:49:45.073365",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4d8c8e0866d0c9e29abeb2d675cc8ae3": {
+    "url": "https://tax.gov.ae/ar/default.aspx",
+    "timestamp": "2025-08-06T11:49:46.083003",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c4c318d37d09be12c8f44956c6173378": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax/excise.tax.refunds.aspx",
+    "timestamp": "2025-08-06T11:49:47.092022",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "bb0acc2b132fe39002dbc367952209e7": {
+    "url": "https://tax.gov.ae/ar/open.data/opendata.3d.aspx",
+    "timestamp": "2025-08-06T11:49:48.099067",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "663e948204a600f30fade641030bb7b0": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.agents/registered.tax.agents.aspx",
+    "timestamp": "2025-08-06T11:49:49.106069",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f32b34888e16189a8a4b74146016ebe7": {
+    "url": "https://tax.gov.ae/ar/emaratax.aspx",
+    "timestamp": "2025-08-06T11:49:50.113608",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f102b6016728e6641fa63c0ed877039f": {
+    "url": "https://tax.gov.ae/ar/open.data/open.data.publication.plan.aspx",
+    "timestamp": "2025-08-06T11:49:51.118962",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4b17a11cff9166d7bc624f22673e9821": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax/excise.tax.topics.aspx",
+    "timestamp": "2025-08-06T11:49:52.127340",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0f1dc11b1ea66c609badc454f1889258": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.agents/how.to.become.a.tax.agent.aspx",
+    "timestamp": "2025-08-06T11:49:53.132948",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "1e545b89f3ccfc1be4aa55efe66051d4": {
+    "url": "https://tax.gov.ae/ar/eparticipation/eparticipation.policy.aspx",
+    "timestamp": "2025-08-06T11:49:54.143126",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "574a8562290fb6c9e7419c7d4c8c7720": {
+    "url": "https://tax.gov.ae/ar/content/terms.conditions.aspx",
+    "timestamp": "2025-08-06T11:49:55.151045",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "081f48b97a1f0f6e44a9bf61d396a753": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat/guides.references.aspx",
+    "timestamp": "2025-08-06T11:49:56.154752",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "6eaefc2d3b74c5099dd764959d41bd85": {
+    "url": "https://tax.gov.ae/ar/media.centre.aspx",
+    "timestamp": "2025-08-06T11:49:57.161128",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "e5416e0063f17f42576cfb8b1bfb7249": {
+    "url": "https://tax.gov.ae/ar/taxes/corporate.tax.aspx",
+    "timestamp": "2025-08-06T11:49:58.167782",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "bf08bc07afa9f69b4a93046cb2b30eaf": {
+    "url": "https://tax.gov.ae/ar/careers.aspx",
+    "timestamp": "2025-08-06T11:49:59.174823",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "a0566b8a4e3060f40d4d79a965ff118b": {
+    "url": "https://tax.gov.ae/ar/media.centre/image.gallery.aspx",
+    "timestamp": "2025-08-06T11:50:00.181222",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "95dfbf489d1b0d8708bcb81a757e3361": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.accounting.software.vendors.aspx",
+    "timestamp": "2025-08-06T11:50:01.187738",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "5fa9f21d9cddce9b50c13fe754a00790": {
+    "url": "https://tax.gov.ae/sitemap.xml",
+    "timestamp": "2025-08-06T11:50:02.195648",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "b4251ffaa9f04a730df0494ac85b3b18": {
+    "url": "https://tax.gov.ae/ar/tax.support/clearing.companies.aspx",
+    "timestamp": "2025-08-06T11:50:03.203764",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "fd5bbd1a45896fba7e5dfd3e3c0b592e": {
+    "url": "https://tax.gov.ae/ar/media.centre/events/bag.aspx",
+    "timestamp": "2025-08-06T11:50:04.208699",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "56e77f1904820a752d9941c4a5baa5f1": {
+    "url": "https://tax.gov.ae//ar/ects/process.key.message/submit.and.pay.tax.return.aspx",
+    "timestamp": "2025-08-06T11:50:05.216234",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "cdbb6e6f55d19ed5bc012dff3fa4f489": {
+    "url": "https://tax.gov.ae/ar/faq.aspx",
+    "timestamp": "2025-08-06T11:50:06.223634",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "911cce6ab8186bcc5bb56fa48f67eb46": {
+    "url": "https://tax.gov.ae/ar/ftasitemap.aspx",
+    "timestamp": "2025-08-06T11:50:07.230550",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0035a5f4df4477f43762ba37bfcc94eb": {
+    "url": "https://tax.gov.ae/ar/taxes/corporate.tax/Workshops.aspx",
+    "timestamp": "2025-08-06T11:50:08.233767",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "5d55416d6524b1ec352a82a114436ac5": {
+    "url": "https://tax.gov.ae/ar/user/login.aspx",
+    "timestamp": "2025-08-06T11:50:09.240762",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "56ce5dad79e41a5682b776fadfd3fe0a": {
+    "url": "https://tax.gov.ae/ar/media.centre/news.aspx",
+    "timestamp": "2025-08-06T11:50:10.247390",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c050c59db0d8ef3d296aa8875cc73ccb": {
+    "url": "https://tax.gov.ae/ar/media.centre/video.gallery.aspx",
+    "timestamp": "2025-08-06T11:50:11.249588",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "fdb4c2f3b306be3893e76e4b36a104c5": {
+    "url": "https://tax.gov.ae/ar/services/vat.refund.for.uae.nationals.homebuilders.aspx",
+    "timestamp": "2025-08-06T11:50:12.255997",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "ee0e541ab59c28f8bc02b3d6b3a72a7c": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/the.federal.tax.authority.emphasizes.the.importance.of.aspx",
+    "timestamp": "2025-08-06T11:50:13.262375",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "b6a2ca987e9a8d2d672608ec317988c0": {
+    "url": "https://tax.gov.ae/ar/sustainable.development.goals.aspx",
+    "timestamp": "2025-08-06T11:50:14.268759",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "3f8a140ad3be713fe65e1f88e766ec31": {
+    "url": "https://tax.gov.ae/ar/open.data/visual.open.data.aspx",
+    "timestamp": "2025-08-06T11:50:15.291540",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "579481394f0c838a8135a84f83986fe4": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax/excisetax.scenarios.aspx",
+    "timestamp": "2025-08-06T11:50:16.293672",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "2afc36bdf46bb61af1f367e840f0fd2c": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.accounting.software.vendors/accredited.tax.accounting.software.vendors.aspx",
+    "timestamp": "2025-08-06T11:50:17.301309",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "e2ce4056fd29515984bd37c26e2d565f": {
+    "url": "https://tax.gov.ae/ar/search.aspx",
+    "timestamp": "2025-08-06T11:50:18.308454",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "d3f56adc5eb3231a962dbcaad66ea95a": {
+    "url": "https://tax.gov.ae/ar/content/dts.app.aspx",
+    "timestamp": "2025-08-06T11:50:19.315753",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "38a2ed6a08a69fd9de57caa99d582a82": {
+    "url": "https://tax.gov.ae/ar/about.fta/knowledge.Center.Page.aspx",
+    "timestamp": "2025-08-06T11:50:20.318034",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "8cc9f81e44a718ecdfb1440a29b4956d": {
+    "url": "https://tax.gov.ae/ar/taxes/corporate.tax/corporate.tax.topics.aspx",
+    "timestamp": "2025-08-06T11:50:21.325870",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "8871faea614315867350f07f8e330ff7": {
+    "url": "https://tax.gov.ae/ar/content/accessibility.policy.aspx",
+    "timestamp": "2025-08-06T11:50:22.330883",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "6529dfdb2a3f2aacf532730092ce99f3": {
+    "url": "https://tax.gov.ae/ar/content/glossary.aspx",
+    "timestamp": "2025-08-06T11:50:23.337365",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "6040d779180fe07cf783b46722c3662e": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat/elearning.aspx",
+    "timestamp": "2025-08-06T11:50:24.343648",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "656539e31bb26cc7f58d38c84e97ff56": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat/vat.topics.aspx",
+    "timestamp": "2025-08-06T11:50:25.350146",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c8b9bbd77782736319d4fc2ba71ddb68": {
+    "url": "https://tax.gov.ae/ar/about.fta/fta.strategy.aspx",
+    "timestamp": "2025-08-06T11:50:26.352768",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "7e2a93c69e75b172723aecba5cd6c682": {
+    "url": "https://tax.gov.ae/ar/Legislation.aspx",
+    "timestamp": "2025-08-06T11:50:27.359979",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f07fda500eaed74abe762538e993adf3": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat/refunds.aspx",
+    "timestamp": "2025-08-06T11:50:28.366929",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "6580a1b9e3bd30811c9e539327dc07db": {
+    "url": "https://tax.gov.ae/ar/open.data/opendata.policy.aspx",
+    "timestamp": "2025-08-06T11:50:29.374060",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "de75b9b8312ef75e27e1f479688a4cd7": {
+    "url": "https://tax.gov.ae/ar/taxes/corporate.tax/events.aspx",
+    "timestamp": "2025-08-06T11:50:30.381298",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "ee0820a7ccd5527c243ef478180af424": {
+    "url": "https://tax.gov.ae//ar/services.aspx",
+    "timestamp": "2025-08-06T11:50:31.385211",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "af980d505b48b32657f40ef214d73784": {
+    "url": "https://tax.gov.ae/ar/announcements.aspx",
+    "timestamp": "2025-08-06T11:50:32.387974",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4e36c06f8956fe2f690d9972c3c6921f": {
+    "url": "https://tax.gov.ae/ar/about.fta/who.we.are.aspx",
+    "timestamp": "2025-08-06T11:50:33.396457",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0c3967f48caf7da12a8b69bc870d4746": {
+    "url": "https://tax.gov.ae/ar/media.centre/monthly.newsletter.aspx",
+    "timestamp": "2025-08-06T11:50:34.398521",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "77de95e6d7b591c84bdad7cb9be6c38e": {
+    "url": "https://tax.gov.ae/ar/about.fta/why.have.taxes.aspx",
+    "timestamp": "2025-08-06T11:50:35.403072",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "3937c6874747b6e5fc5a5205b07383f7": {
+    "url": "https://tax.gov.ae/ar/taxes/vat/guides.references.aspx",
+    "timestamp": "2025-08-06T11:50:36.410051",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "9742d8dcbb0e1db230c62cc774be16f5": {
+    "url": "https://tax.gov.ae/ar/eparticipation.aspx",
+    "timestamp": "2025-08-06T11:50:37.422816",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "2e1711d95a1775b9792a252791536537": {
+    "url": "https://tax.gov.ae/ar/whistleblowing.form.aspx",
+    "timestamp": "2025-08-06T11:50:38.426821",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "43d9ad5da819fb32af476a9611921fc6": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.agents.aspx",
+    "timestamp": "2025-08-06T11:50:39.430703",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "6fdd1ac27c16adfe88136179ef182995": {
+    "url": "https://tax.gov.ae/ar/rss/rss.aspx",
+    "timestamp": "2025-08-06T11:50:40.439021",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4fa5d7bf7b340d24692b784e3e067303": {
+    "url": "https://tax.gov.ae/ar/about.fta/fta.awards.and.certificates.aspx",
+    "timestamp": "2025-08-06T11:50:41.447736",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "85873308f7f4478ea052b2bd404f0dc2": {
+    "url": "https://tax.gov.ae/ar/services/services.with.partners.aspx",
+    "timestamp": "2025-08-06T11:50:42.454788",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "e88ef4a16cd04f3f1176e93ed6b8b7f2": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/federal.tax.authority.over.3.5.million.noncompliant.excise.goods.are.seized.aspx",
+    "timestamp": "2025-08-06T11:50:43.457879",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "17b8275120a0cb01b78f6bb933ab7c5c": {
+    "url": "https://tax.gov.ae/ar/esr.aspx",
+    "timestamp": "2025-08-06T11:50:44.464441",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "bac197c22fedc146091ae64dca48fd62": {
+    "url": "https://tax.gov.ae/ar/tax.dispute.resolution.aspx",
+    "timestamp": "2025-08-06T11:50:45.471429",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "9c4736f2aa6198ed27cb4b83987b56d4": {
+    "url": "https://tax.gov.ae/ar/Search.aspx",
+    "timestamp": "2025-08-06T11:50:46.477434",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "37c7fb074740a7266d6865c7f3d0a7fb": {
+    "url": "https://tax.gov.ae/ar/tax.support/tax.agents/tax.agent.renewal.aspx",
+    "timestamp": "2025-08-06T11:50:47.483681",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f9f894b80c8fdbde6c93793c08c723b9": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax/excise.elearning.aspx",
+    "timestamp": "2025-08-06T11:50:48.492339",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "eeef76ca555f5f5eff6e03119b7b7a1c": {
+    "url": "https://tax.gov.ae/ar/services/tax.clarifications.request.aspx",
+    "timestamp": "2025-08-06T11:50:49.501060",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f448b3fe7cd7c9385353b2ccc20854fe": {
+    "url": "https://tax.gov.ae/ar/emergency.notifications.aspx",
+    "timestamp": "2025-08-06T11:50:50.507768",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f7597e608e2699a0ac9c062b0497ef05": {
+    "url": "https://tax.gov.ae/ar/about.fta/taxpayer.charter.aspx",
+    "timestamp": "2025-08-06T11:50:51.516793",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "cbe2793407f067eb4b07c08ea607fd63": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/federal.tax.authority.holds.workshop.in.abu.dhabi.on.corporate.tax.for.family.foundations.aspx",
+    "timestamp": "2025-08-06T11:50:52.525560",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "7d6adbe8ccaec011dfe6f9a1a84ef963": {
+    "url": "https://tax.gov.ae/ar/esr/economic.substance.regulations.guide.aspx",
+    "timestamp": "2025-08-06T11:50:53.534702",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0be6a48944572f20519a30450c5b3df1": {
+    "url": "https://tax.gov.ae/ar/media.centre/media.kit.aspx",
+    "timestamp": "2025-08-06T11:50:54.543453",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "77a95c4556aa2d33c533ae5dcaf116f6": {
+    "url": "https://tax.gov.ae/ar/media.centre/news/more.than.33.9.thousand.beneficiaries.from.corporate.tax.late.registration.penalty.waiver.initiative.aspx",
+    "timestamp": "2025-08-06T11:50:55.552203",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "57f14a45672d5fc9a6de1cfc723246dd": {
+    "url": "https://tax.gov.ae/ar/about.fta.aspx",
+    "timestamp": "2025-08-06T11:50:56.558098",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c1accbb9c3a806c1b2e664cd19f84103": {
+    "url": "https://tax.gov.ae/ar/legislation.aspx",
+    "timestamp": "2025-08-06T11:50:57.564947",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "905b2c2077d5480441ae5f241598ed61": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat/vat.topics/registration.for.vat.aspx",
+    "timestamp": "2025-08-06T11:50:58.571106",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4ce77d5fb9f0a69b248266781e7e8845": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat.aspx",
+    "timestamp": "2025-08-06T11:50:59.577139",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "c34c8de11bb4f104e13b20ff9b6316b0": {
+    "url": "https://tax.gov.ae/ar/eparticipation/Polls.aspx",
+    "timestamp": "2025-08-06T11:51:00.586057",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "9a033b81246f4559a1c7154111d816fd": {
+    "url": "https://tax.gov.ae/ar/contact.us.aspx",
+    "timestamp": "2025-08-06T11:51:01.594845",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "a0b6f9f0b70f7945a5d8b731546d249b": {
+    "url": "https://tax.gov.ae/ar/tax.support/tasheel.centers.aspx",
+    "timestamp": "2025-08-06T11:51:02.604066",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "dff33d9b08a899003b77fd86c0c3794c": {
+    "url": "https://tax.gov.ae/ar/media.centre/annual.reports.aspx",
+    "timestamp": "2025-08-06T11:51:03.608150",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "f12aa196f914ff007ef4ec83a57767d5": {
+    "url": "https://tax.gov.ae/ar/taxes/Vat/refunds/uae.nationals.building.new.residences.aspx",
+    "timestamp": "2025-08-06T11:51:04.616900",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "0b90d81479ea7d60abbaea5f54116ab5": {
+    "url": "https://tax.gov.ae/ar/tax.support.aspx",
+    "timestamp": "2025-08-06T11:51:05.624744",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "b8e448e42dbbc2255e6ddc03a8fe38e1": {
+    "url": "https://tax.gov.ae/sitemaps.xml",
+    "timestamp": "2025-08-06T11:51:06.633687",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "de2561c25f294a842a1fd467d9e14b53": {
+    "url": "https://tax.gov.ae/ar/open.data.aspx",
+    "timestamp": "2025-08-06T11:51:07.639601",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "587d0d7933e3d76254e28f9ab0973a1b": {
+    "url": "https://tax.gov.ae//ar/taxes/corporate.tax.aspx",
+    "timestamp": "2025-08-06T11:51:08.646740",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "98d86a2c4482b0087b1bf338c070545a": {
+    "url": "https://tax.gov.ae/ar/esr/economic.substance.regulations.aspx",
+    "timestamp": "2025-08-06T11:51:09.653303",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "4d47047d7ee11801ea04c0ffff6017b0": {
+    "url": "https://tax.gov.ae/ar/taxes/excise.tax/excise.tax.topics/digital.tax.stamps/dts.app.aspx",
+    "timestamp": "2025-08-06T11:51:10.659259",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  },
+  "d6280d1aba7d82ac861937d8ce530001": {
+    "url": "https://tax.gov.ae/en/",
+    "timestamp": "2025-08-06T11:51:11.665953",
+    "title": "",
+    "text_content": "",
+    "forms": [],
+    "tables": [],
+    "metadata": {}
+  }
+}
